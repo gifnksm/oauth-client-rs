@@ -13,7 +13,7 @@ workflows:
         - 'codecov/codecov-action@v7.1.1'
         - 'dtolnay/rust-toolchain@v1'
         - 'swatinem/rust-cache@v2.9.3'
-        - 'taiki-e/install-action@v2.90.18'
+        - 'taiki-e/install-action@v2.90.19'
 dependencies:
     'actions-rust-lang/audit@v1.2.7':
         ref: 'v1.2.7'
@@ -59,8 +59,8 @@ dependencies:
         commit: 'sha1-d1527c8f67ef9af357290475d4af4b0fab8f12e0'
         owner_id: 580492
         repo_id: 298565987
-    'taiki-e/install-action@v2.90.18':
-        ref: 'v2.90.18'
-        commit: 'sha1-ddbdb3c12fbe943b2930a6348dda5ca57d70454f'
+    'taiki-e/install-action@v2.90.19':
+        ref: 'v2.90.19'
+        commit: 'sha1-b1bff72f9b577aab3eca17ec2d85fb5926c2c457'
         owner_id: 43724913
         repo_id: 442947557
