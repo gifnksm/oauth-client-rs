@@ -318,16 +318,15 @@ pub fn check_signature_request<R: GenericRequest>(
     auth_params_without_signature[0] = &auth_params_without_signature[0]["OAuth ".len()..];
     let query: Result<Vec<(&str, &str)>, VerifyError> = auth_params_without_signature
         .into_iter()
-        .map(|qp|
-            split_key_value_pair(qp).map(|(k,v)| (k, &v[1..v.len()-1]))
-        )
+        .map(|qp| split_key_value_pair(qp).map(|(k, v)| (k, &v[1..v.len() - 1])))
         // Append the query from URL params at the end
         .chain(
             if let Some(query_params) = query_params.take() {
                 query_params.into_iter()
             } else {
                 Vec::new().into_iter()
-            }.map(split_key_value_pair)
+            }
+            .map(split_key_value_pair),
         )
         .collect();
     let mut query = query?;
